@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <div class="menu">
+        <a href="index.php">Início</a>
+        <a href="listar.php">Listar</a>
+    </div>
+    <h2>Cadastro de Computador</h2>
+    <form action="salvar.php" method="post">
+        <label>Patrimônio:</label><input type="text" name="patrimonio"><br>
+        <label>Nome:</label><input type="text" name="nome"><br>
+        <label>Laboratório:</label><input type="text" name="laboratorio"><br>
+        <label>Sistema Operacional:</label><input type="text" name="sistema_operacional"><br>
+        <label>Status:</label>
+        <select name="status">
+            <option>Ativo</option>
+            <option>Manutenção</option>
+        </select><br><br>
+        <button type="submit">Salvar</button>
+    </form>
+</body>
+
+</html>
